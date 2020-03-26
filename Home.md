@@ -1,1 +1,1 @@
-Welcome to the lexicon wiki!
+Welcome to The Confederation of 
