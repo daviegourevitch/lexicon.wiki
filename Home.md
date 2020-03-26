@@ -1,1 +1,1 @@
-Welcome to the lexicon wiki!
+A lexicon about the Confederation of Legions up to the year 2030
