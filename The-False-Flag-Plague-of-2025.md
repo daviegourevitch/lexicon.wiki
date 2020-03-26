@@ -1,4 +1,4 @@
-The False Flag Plague was a social catastrophe beginning on March 21st 2025 that caused [Nufornia](Nufornia) residents to believe that they were under the effects of a plague. 
+The False Flag Plague was a social catastrophe beginning on March 21st 2025 that caused [[Nufornia]] residents to believe that they were under the effects of a plague. 
 
 # Cause
 After the [radioactive refugees](radioactive-refugees) of the [3rd Japan-CoL war](3rd-Japan-CoL-War) fled via lifeboats over the pacific ocean, seeking refuge on the west coast of the CoL. The refugees spread quickly across the coast, spreading their radioactive toxins as they migrated. With lasting fear from the recent Coronavirus [False Plague of 2020](The-False-Flag-Plague-of-2020), citizens began feigning symptoms.
