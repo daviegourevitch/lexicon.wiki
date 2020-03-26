@@ -1,4 +1,4 @@
 # Missing Pages
-- [[Seattle, WA]]
+- [[Seattle, NW]]
 - [[Augustine Chandler]]
 - [[Richard Hawk]]
