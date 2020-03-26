@@ -1,0 +1,1 @@
+The False Flag Plague was a social catastrophe beginning on March 21st 2025 after the [radioactive refugees](https://github.com/daviegourevitch/lexicon/wiki/radioactive_refugees) of the [3rd Japan-CoL war](https://github.com/daviegourevitch/lexicon/3rd Japan-CoL War/)
